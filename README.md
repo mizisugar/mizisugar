@@ -1,4 +1,4 @@
-![](https://komarev.com/ghpvc/?username=mizi-sugat) 
+![](https://komarev.com/ghpvc/?username=mizi-sugar) 
 
 ![demo](https://64.media.tumblr.com/ba1e25658615ea964513212271a39caf/2aa588e5ba56abcc-3d/s1280x1920/21cb7a7337023251d022b377b8bdfa7e78418d65.pnj)
 ![demo](https://64.media.tumblr.com/b9ce5b28d00c1d97567b20ecca2f8cf6/2aa588e5ba56abcc-59/s1280x1920/bd528b480c96d7e511ef876f988d5475afc50b53.pnj) 
